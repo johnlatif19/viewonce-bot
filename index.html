@@ -3,54 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ViewOnce Vault</title>
+    <title>ViewOnce</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header class="header">
         <div class="container">
-            <h1 class="logo">ViewOnce Vault</h1>
-            <p class="tagline">احفظ رسائل العرض لمرة واحدة قبل أن تختفي</p>
+            <h1 class="logo">ViewOnce</h1>
+            <p class="tagline">اربط رقمك واحصل على رمز الاقتران</p>
         </div>
     </header>
 
     <main class="main">
-        <section class="hero">
+        <section class="connect-section">
             <div class="container">
-                <h2 class="hero-title">بوت يحفظ View Once تلقائياً</h2>
-                <p class="hero-text">
-                    يعمل البوت على التقاط الصور والفيديوهات والرسائل الصوتية المرسلة بنظام "العرض لمرة واحدة"
-                    وحفظها على الخادم فور وصولها، دون أي تدخل يدوي.
-                </p>
-                <a href="#status" class="btn">تحقق من الحالة</a>
-            </div>
-        </section>
-
-        <section class="features">
-            <div class="container">
-                <div class="feature-card">
-                    <h3>التقاط فوري</h3>
-                    <p>يتم حفظ الوسائط لحظة وصولها قبل أن تختفي من المحادثة.</p>
+                <h2 class="section-title">ربط رقم جديد</h2>
+                <div class="input-group">
+                    <input type="text" id="phoneInput" placeholder="مثال: 201234567890" class="phone-input">
+                    <button id="connectBtn" class="btn">طلب رمز الاقتران</button>
                 </div>
-                <div class="feature-card">
-                    <h3>دعم متعدد</h3>
-                    <p>صور، فيديوهات، ورسائل صوتية — كلها تُحفظ بنفس الكفاءة.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>تخزين منظم</h3>
-                    <p>كل ملف يُحفظ باسم فريد مع طابع زمني لسهولة الرجوع إليه.</p>
+                <div id="codeDisplay" class="code-display hidden">
+                    <p>رمز الاقتران الخاص بك:</p>
+                    <span id="pairingCode" class="pairing-code"></span>
+                    <p class="hint">أدخله في WhatsApp → الأجهزة المرتبطة → الربط باستخدام رقم الهاتف</p>
                 </div>
             </div>
         </section>
 
-        <section id="status" class="status">
+        <section class="sessions-section">
             <div class="container">
-                <h2 class="section-title">حالة البوت</h2>
-                <div class="status-box">
-                    <span class="status-dot" id="statusDot"></span>
-                    <span class="status-text" id="statusText">جارٍ التحقق...</span>
+                <h2 class="section-title">الأرقام المرتبطة</h2>
+                <div id="sessionsList" class="sessions-list">
+                    <p class="empty-msg">لا توجد أرقام مرتبطة بعد.</p>
                 </div>
-                <p class="status-note">يتم فحص الاتصال بخادم البوت كل 30 ثانية.</p>
             </div>
         </section>
     </main>
