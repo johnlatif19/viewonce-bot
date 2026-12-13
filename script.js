@@ -1,4 +1,4 @@
-const API_URL = 'http://viewonce-bot.up.railway.app/health';
+const API_URL = 'http://viewonce-bot-backend.up.railway.app/health';
 
 const statusDot = document.getElementById('statusDot');
 const statusText = document.getElementById('statusText');
